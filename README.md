@@ -14,6 +14,6 @@ Space to restart.
 My favorite part about this game is that it exists. That's really what I look for in a game called "Frog Eater 8000" and I'm extremely happy to say that I meet those standards.
 
 ## Future ambitions
-I hope that this inspires others to make actual games called things like "Frog Eater 7000" and "Frog Eater 9000" and have them be real and not fake straws so that they can laugh as their friend desperately tries to find some reality in a world that is increasingly fake.
+I hope that this inspires others to make actual games called things like "Frog Eater 7000" and "Frog Eater 9000" and have them be real games and not cheap entertainment so that they can laugh as their friend desperately tries to find some reality in a world that is increasingly fake.
 
 But I won't hold my breath.
