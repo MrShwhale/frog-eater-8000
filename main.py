@@ -1,12 +1,40 @@
 import pygame
 import math
 import random
+from time import time
 from pathlib import Path
+from pypresence.types import ActivityType, StatusDisplayType
+from pypresence.presence import Presence
 
 pygame.init()
 screen: pygame.Surface = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 clock = pygame.time.Clock()
 running: bool = True
+
+RPC_ENABLE = False
+if RPC_ENABLE:
+    client_id: str = "1585099952718086270"
+    RPC = Presence(client_id)
+    RPC.connect()
+
+    epoch = int(time() * 1000)
+
+    # We want to have been playing for 2 - 3 hours at the start
+    offset = int((2 + random.random()) * 60 * 60 * 1000)
+    epoch = epoch - offset
+
+    RPC.update(
+        name="Frog Eater 8000",
+        activity_type=ActivityType.PLAYING,
+        status_display_type=StatusDisplayType.NAME,
+        large_image="images_res",
+        start=epoch,
+        state="In a party",
+        # large_text="",
+        party_id="frog",
+        party_size=[1,5],
+        buttons=[{"label": "Join", "url": ""}],
+    )
 
 counter_font = pygame.font.SysFont(None, 40)
 too_many_font = pygame.font.SysFont(None, 64)
@@ -16,8 +44,6 @@ class Frog:
     def __init__(self, screen_size: tuple[int, int]) -> None:
         photo_dir = Path(__file__).parent / "pics" / "display"
         photos = list(photo_dir.glob("*.png"))
-        if not photos:
-            raise FileNotFoundError(f"No frog photos found in {photo_dir}")
 
         self.image: pygame.Surface = pygame.image.load(str(random.choice(photos))).convert()
         self.rect: pygame.Rect = self.image.get_rect()
