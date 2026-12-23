@@ -11,7 +11,7 @@ screen: pygame.Surface = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
 clock = pygame.time.Clock()
 running: bool = True
 
-RPC_ENABLE = False
+RPC_ENABLE = True
 if RPC_ENABLE:
     client_id: str = "1585099952718086270"
     RPC = Presence(client_id)
