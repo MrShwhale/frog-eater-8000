@@ -33,7 +33,7 @@ if RPC_ENABLE:
         # large_text="",
         party_id="frog",
         party_size=[1,5],
-        buttons=[{"label": "Join", "url": ""}],
+        buttons=[{"label": "Join", "url": "https://github.com/MrShwhale/frog-eater-8000"}],
     )
 
 counter_font = pygame.font.SysFont(None, 40)
