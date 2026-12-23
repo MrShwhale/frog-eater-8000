@@ -42,7 +42,7 @@ munch_sound = pygame.mixer.Sound(str(Path(__file__).parent / "munch-sound-effect
 
 class Frog:
     def __init__(self, screen_size: tuple[int, int]) -> None:
-        photo_dir = Path(__file__).parent / "pics" / "display"
+        photo_dir = Path(__file__).parent / "pics"
         photos = list(photo_dir.glob("*.png"))
 
         self.image: pygame.Surface = pygame.image.load(str(random.choice(photos))).convert()
